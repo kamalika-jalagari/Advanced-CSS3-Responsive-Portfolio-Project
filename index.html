@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced CSS3 Responsive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1>My Portfolio</h1>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="theme-toggle">🌙</button>
+    </nav>
+</header>
+
+<main class="grid-layout">
+
+    <section class="hero">
+        <h2>Hello, I'm Kamalika - a Web Developer</h2>
+        <p>
+            Building responsive, modern and user-friendly websites
+            using HTML5 and CSS3.
+        </p>
+    </section>
+
+    <section id="about" class="card">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate web developer with a strong interest in
+            creating responsive and accessible web applications.
+        </p>
+    </section>
+
+    <section id="projects" class="card">
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <article class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>
+                    Personal portfolio built with HTML5 and CSS3.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <h3>Landing Page</h3>
+                <p>
+                    Responsive landing page using Flexbox.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <h3>Blog Layout</h3>
+                <p>
+                    Modern blog layout created using CSS Grid.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+        <p>Email: kamalikajalagari810@gmail.com</p>
+        <p>Phone: +91 9100744854</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 My Portfolio. All Rights Reserved.</p>
+</footer>
+
+<script>
+const toggleBtn = document.getElementById("theme-toggle");
+
+toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        toggleBtn.textContent = "☀️";
+    } else {
+        toggleBtn.textContent = "🌙";
+    }
+});
+</script>
+
+</body>
+</html>
